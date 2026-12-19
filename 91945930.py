@@ -587,4 +587,4 @@ async def custom_help(ctx):
     )
     await ctx.send(help_text)
 
-bot.run("MTU4MzIxOTMzMzI4OTYwNzIyMQ.GMAUHz.d-_SKhIibqcWfecwH1yuWHl4SAv2qhVwJkwa3Y")
+bot.run("MTU4MzIxOTMzMzI4OTYwNzIyMQ.G7_uXg.W8fn4FIbGrjso_E7TlhUWlganHJOxW5Sqio5f0")
